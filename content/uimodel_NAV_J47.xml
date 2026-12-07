@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel csempeMod="MENU" id="NAV_J47" info="Kérelem hivatalos zár előállításának engedélyezésére" mainDocumentId="NAV_J47" major="1" minor="11" mukodesiMod="NORMAL" name="NAV_J47" templateType="single" tipus="KERELEM" webDefaultLength="4" webInfo="Kérelem hivatalos zár előállításának engedélyezésére" webName="NAV_J47" webOnell="false">
+<WebUIModel csempeMod="MENU" id="NAV_J47" info="Kérelem hivatalos zár előállításának engedélyezésére" mainDocumentId="NAV_J47" major="1" minor="12" mukodesiMod="NORMAL" name="NAV_J47" templateType="single" tipus="KERELEM" webDefaultLength="4" webInfo="Kérelem hivatalos zár előállításának engedélyezésére" webName="NAV_J47" webOnell="false">
     <Form id="NAV_J47" name="NAV_J47" webDefaultLength="4" webInfo="Kérelem hivatalos zár előállításának engedélyezésére" webName="NAV_J47">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
@@ -4935,99 +4935,96 @@
         </Menu>
         <Message id="1" msgLevel="warning">
             <CalcId>47</CalcId>
-            <Msg>Csak akkor tölthető, ha új vagy módosítás a kérelem jellege. (Hibakód=&lt;47&gt;)</Msg>
+            <CalcId>13</CalcId>
+            <Msg>[Hivatalos zár adatok meghatározása] A Hivatalos zár adatok meghatározása főmenüt akkor kell kitölteni, ha a kérelem jellege Új vagy Módosítás!  (Hibakód=&lt;M016&gt;)</Msg>
         </Message>
         <Message id="2" msgLevel="fatalerror">
-            <CalcId>101000</CalcId>
+            <CalcId>29</CalcId>
             <Msg>[Hivatalos zár adatok meghatározása/Hivatalos zár adatok] Új kérelemnél a Hivatalos zár adatok mezőcsoportot ki kell tölteni!  (Hibakód=&lt;M009&gt;)</Msg>
         </Message>
         <Message id="3" msgLevel="fatalerror">
-            <CalcId>101001</CalcId>
+            <CalcId>32</CalcId>
             <Msg>[Azonosító adatok/Azonosító adatok] Az adóazonosító jelet vagy az adószámot kötelező kitölteni!  (Hibakód=&lt;M010&gt;)</Msg>
         </Message>
         <Message id="4" msgLevel="fatalerror">
-            <CalcId>101002</CalcId>
+            <CalcId>40</CalcId>
             <Msg>[Azonosító adatok/Bejelentés-azonosítás] Ha az igényelt sorszám mennyiségét kitöltötte, akkor a felhasználási időszakot is ki kell tölteni!  (Hibakód=&lt;M011&gt;)</Msg>
         </Message>
         <Message id="5" msgLevel="fatalerror">
-            <CalcId>101003</CalcId>
-            <CalcId>101004</CalcId>
-            <CalcId>101005</CalcId>
+            <CalcId>100001</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
             <Msg>[Hivatalos zár adatok meghatározása/Hivatalos zár adatok] A típust , zárazonosítót és a kiszerelés mezőt együttesen kell kitölteni!  (Hibakód=&lt;M012&gt;)</Msg>
         </Message>
         <Message id="6" msgLevel="fatalerror">
-            <CalcId>101006</CalcId>
+            <CalcId>44</CalcId>
             <Msg>[Azonosító adatok/Bejelentés-azonosítás] A sorszámtartomány felhasználási időszak vége a felhasználási időszak kezdeteként megadott év utolsó napja lehet!  (Hibakód=&lt;M013&gt;)</Msg>
         </Message>
         <Message id="7" msgLevel="fatalerror">
-            <CalcId>101007</CalcId>
+            <CalcId>45</CalcId>
             <Msg>[Azonosító adatok/Azonosító adatok] A kérelem jellegét kötelező kitölteni!  (Hibakód=&lt;M014&gt;)</Msg>
         </Message>
         <Message id="8" msgLevel="fatalerror">
-            <CalcId>101008</CalcId>
+            <CalcId>46</CalcId>
             <Msg>[Azonosító adatok/Bejelentés-azonosítás] Sorszámtartomány igényléskor az igényelt sorszám mennyisége rovat kitöltése kötelező!  (Hibakód=&lt;M015&gt;)</Msg>
         </Message>
         <Message id="9" msgLevel="error">
-            <CalcId>101009</CalcId>
-            <CalcId>100002</CalcId>
-            <CalcId>100003</CalcId>
-            <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
-        </Message>
-        <Message id="10" msgLevel="warning">
-            <CalcId>13</CalcId>
-            <Msg>(Hibakód=&lt;m006&gt;)</Msg>
-        </Message>
-        <Message id="11" msgLevel="error">
-            <CalcId>33</CalcId>
-            <Msg>tiltéstöröl ( kitöltött ( SZEKHELYV_JEL ) , "T_LPHAZ" ) (Hibakód=&lt;33/&gt;)</Msg>
-        </Message>
-        <Message id="12" msgLevel="error">
-            <CalcId>34</CalcId>
-            <Msg>tiltéstöröl ( kitöltött ( SZEKHELYV_JEL ) , "T_LPHAZ" ) (Hibakód=&lt;34/&gt;)</Msg>
-        </Message>
-        <Message id="13" msgLevel="error">
-            <CalcId>39</CalcId>
-            <Msg>tiltéstöröl ( kitöltött ( SZEKHELYV_JEL ) , "T_LPHAZ" ) (Hibakód=&lt;39/&gt;)</Msg>
-        </Message>
-        <Message id="14" msgLevel="fatalerror">
-            <CalcId>3</CalcId>
-            <Msg>[Azonosító adatok/Azonosító adatok] Az adószám CDV hibás!  (Hibakód=&lt;M003&gt;)</Msg>
-        </Message>
-        <Message id="15" msgLevel="fatalerror">
-            <CalcId>4</CalcId>
-            <Msg>[Azonosító adatok/Azonosító adatok] Az adóazonosító jel vagy az adószám közül csak az egyiket lehet kitölteni!  (Hibakód=&lt;M004&gt;)</Msg>
-        </Message>
-        <Message id="16" msgLevel="fatalerror">
-            <CalcId>5</CalcId>
-            <Msg>[Azonosító adatok/Azonosító adatok] Az adóazonosító jel CDV hibás!  (Hibakód=&lt;M001&gt;)</Msg>
-        </Message>
-        <Message id="17" msgLevel="fatalerror">
-            <CalcId>6</CalcId>
-            <Msg>[Azonosító adatok/Azonosító adatok] Az adóazonosító jel vagy az adószám közül csak az egyiket lehet kitölteni!  (Hibakód=&lt;M002&gt;)</Msg>
-        </Message>
-        <Message id="18" msgLevel="fatalerror">
-            <CalcId>7</CalcId>
-            <Msg>[Azonosító adatok/Azonosító adatok] Módosításkor, megszüntetéskor és sorszámtartomány igénylésekor az engedélyszámot meg kell adni!  (Hibakód=&lt;M005&gt;)</Msg>
-        </Message>
-        <Message id="19" msgLevel="fatalerror">
-            <CalcId>8</CalcId>
-            <Msg>[Azonosító adatok/Azonosító adatok] Hibás engedélyszám formátum. Jó formátum (HU9999999H999) !  (Hibakód=&lt;M006&gt;)</Msg>
-        </Message>
-        <Message id="20" msgLevel="fatalerror">
-            <CalcId>12</CalcId>
-            <Msg>[Azonosító adatok/Bejelentés-azonosítás] Ha hiánypótlás jelölt, akkor hivatkozott ügyszám kötelező!  (Hibakód=&lt;M007&gt;)</Msg>
-        </Message>
-        <Message id="21" msgLevel="fatalerror">
-            <CalcId>17</CalcId>
-            <Msg>[Főlap] A bejelentő adóazonosító jele CDV hibás! (Hibakód=&lt;1091923/M008&gt;)</Msg>
-        </Message>
-        <Message id="22" msgLevel="error">
             <CalcId>100004</CalcId>
             <CalcId>100005</CalcId>
             <CalcId>100006</CalcId>
-            <CalcId>100009</CalcId>
+            <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
+        </Message>
+        <Message id="10" msgLevel="error">
+            <CalcId>33</CalcId>
+            <Msg>tiltéstöröl ( kitöltött ( SZEKHELYV_JEL ) , "T_LPHAZ" ) (Hibakód=&lt;33/&gt;)</Msg>
+        </Message>
+        <Message id="11" msgLevel="error">
+            <CalcId>34</CalcId>
+            <Msg>tiltéstöröl ( kitöltött ( SZEKHELYV_JEL ) , "T_LPHAZ" ) (Hibakód=&lt;34/&gt;)</Msg>
+        </Message>
+        <Message id="12" msgLevel="error">
+            <CalcId>39</CalcId>
+            <Msg>tiltéstöröl ( kitöltött ( SZEKHELYV_JEL ) , "T_LPHAZ" ) (Hibakód=&lt;39/&gt;)</Msg>
+        </Message>
+        <Message id="13" msgLevel="fatalerror">
+            <CalcId>3</CalcId>
+            <Msg>[Azonosító adatok/Azonosító adatok] Az adószám CDV hibás!  (Hibakód=&lt;M003&gt;)</Msg>
+        </Message>
+        <Message id="14" msgLevel="fatalerror">
+            <CalcId>4</CalcId>
+            <Msg>[Azonosító adatok/Azonosító adatok] Az adóazonosító jel vagy az adószám közül csak az egyiket lehet kitölteni!  (Hibakód=&lt;M004&gt;)</Msg>
+        </Message>
+        <Message id="15" msgLevel="fatalerror">
+            <CalcId>5</CalcId>
+            <Msg>[Azonosító adatok/Azonosító adatok] Az adóazonosító jel CDV hibás!  (Hibakód=&lt;M001&gt;)</Msg>
+        </Message>
+        <Message id="16" msgLevel="fatalerror">
+            <CalcId>6</CalcId>
+            <Msg>[Azonosító adatok/Azonosító adatok] Az adóazonosító jel vagy az adószám közül csak az egyiket lehet kitölteni!  (Hibakód=&lt;M002&gt;)</Msg>
+        </Message>
+        <Message id="17" msgLevel="fatalerror">
+            <CalcId>7</CalcId>
+            <Msg>[Azonosító adatok/Azonosító adatok] Módosításkor, megszüntetéskor és sorszámtartomány igénylésekor az engedélyszámot meg kell adni!  (Hibakód=&lt;M005&gt;)</Msg>
+        </Message>
+        <Message id="18" msgLevel="fatalerror">
+            <CalcId>8</CalcId>
+            <Msg>[Azonosító adatok/Azonosító adatok] Hibás engedélyszám formátum. Jó formátum (HU9999999H999) !  (Hibakód=&lt;M006&gt;)</Msg>
+        </Message>
+        <Message id="19" msgLevel="fatalerror">
+            <CalcId>12</CalcId>
+            <Msg>[Azonosító adatok/Bejelentés-azonosítás] Ha hiánypótlás jelölt, akkor hivatkozott ügyszám kötelező!  (Hibakód=&lt;M007&gt;)</Msg>
+        </Message>
+        <Message id="20" msgLevel="fatalerror">
+            <CalcId>17</CalcId>
+            <Msg>[Főlap] A bejelentő adóazonosító jele CDV hibás! (Hibakód=&lt;1091923/M008&gt;)</Msg>
+        </Message>
+        <Message id="21" msgLevel="error">
             <CalcId>100007</CalcId>
             <CalcId>100008</CalcId>
+            <CalcId>100009</CalcId>
+            <CalcId>100012</CalcId>
+            <CalcId>100010</CalcId>
+            <CalcId>100011</CalcId>
             <Msg>A mező kötelezően kitöltendő! (Hibakód=&lt;m001&gt;)</Msg>
         </Message>
         <SearchFieldGroupId>120009</SearchFieldGroupId>
